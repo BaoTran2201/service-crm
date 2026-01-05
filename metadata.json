@@ -1,0 +1,10 @@
+{
+  "name": "Service CRM & Financial Tracker",
+  "description": "A professional database management web application for tracking customer identifications, service timelines, 4-week financial allocations (software, servers, maintenance), and administrative statuses with AI-powered insights.",
+  "requestFramePermissions": [],
+  "backendConfig": {
+    "scheduledFunctions": [
+      "dailyExpiryCheck"
+    ]
+  }
+}
